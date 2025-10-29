@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Connect | Complaint</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🏫 Campus Connect</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="complaint.html" class="active">Complaint</a></li>
+        <li><a href="notices.html">Notices</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="tracker.html" class="active">Tracker</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="complaint-section">
+    <h2>Submit Your Complaint</h2>
+    <form id="complaintForm">
+      <label for="category">Category:</label>
+      <select id="category" required>
+        <option value="">Select Category</option>
+        <option>Faculty</option>
+        <option>Hostel</option>
+        <option>Canteen</option>
+        <option>Library</option>
+        <option>Transport</option>
+        <option>Others</option>
+      </select>
+
+      <label for="description">Description:</label>
+      <textarea id="description" placeholder="Write your complaint..." required></textarea>
+
+      <label for="name">Name (Optional):</label>
+      <input type="text" id="name" placeholder="Leave blank to stay anonymous">
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Campus Connect | Made with ❤️ by Team 8</p>
+  </footer>
+</body>
+</html>

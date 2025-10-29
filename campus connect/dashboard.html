@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Connect | Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="admin-header">
+    <h1>📋 Admin Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <section class="admin-section">
+    <h2>Received Complaints</h2>
+    <table>
+      <tr><th>ID</th><th>Category</th><th>Description</th><th>Status</th></tr>
+      <tr><td>1</td><td>Hostel</td><td>Water issue in Block A</td><td>In Review</td></tr>
+      <tr><td>2</td><td>Canteen</td><td>Quality of food</td><td>Resolved</td></tr>
+    </table>
+
+    <h2>Upload New Notice</h2>
+    <form id="noticeForm">
+      <input type="text" id="noticeTitle" placeholder="Enter Notice Title" required>
+      <textarea id="noticeDesc" placeholder="Enter Notice Description" required></textarea>
+      <button type="submit">Upload Notice</button>
+    </form>
+  </section>
+</body>
+</html>

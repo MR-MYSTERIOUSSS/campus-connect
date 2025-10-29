@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Connect | Login</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🏫 Campus Connect</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+        <li><a href="complaint.html">Complaint</a></li>
+        <li><a href="notices.html">Notices</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="login-section">
+    <div class="login-box">
+      <h2>Login to Campus Connect</h2>
+      <p>Select your role and enter credentials</p>
+
+      <label for="role">Role:</label>
+      <select id="role">
+        <option value="student">Student</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <label for="email">Email ID:</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
+
+      <button onclick="loginUser()">Login</button>
+
+      <p class="hint">Demo Admin → admin@college.com | 12345</p>
+      <p class="hint">Demo Student → student@college.com | 12345</p>
+
+      <!--
+        🔧 FUTURE BACKEND INTEGRATION:
+        This section can later be connected to a PHP/MySQL API
+        that validates login credentials securely using sessions or tokens.
+      -->
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Campus Connect | Made with ❤️ by Team 8</p>
+  </footer>
+</body>
+</html>
